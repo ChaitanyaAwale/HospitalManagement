@@ -36,7 +36,7 @@ public class Patient1 {
 	
 	
 	@OneToOne
-	@JoinColumn(name="Patient_id")// connected to patient
+	@JoinColumn(name="Patient_id")// connected to patient1
 	private Insurance insurance;
 	
 	
