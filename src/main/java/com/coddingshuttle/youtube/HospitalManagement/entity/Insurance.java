@@ -39,7 +39,7 @@ public class Insurance {
 	 @CreationTimestamp
 	 private LocalDateTime createdAt;
 	 
-	 @OneToOne(mappedBy="insurance")ll
+	 @OneToOne(mappedBy="insurance")
 	 private Patient1 patient;
 	 
 	 
